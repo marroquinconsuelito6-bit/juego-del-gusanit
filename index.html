@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Juego del Gusanito🐍 (Snake)</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="game-container">
+        <h1>El Gusanito Come Manzanas🐍</h1>
+        <canvas id="gameCanvas" width="400" height="400"></canvas>
+        <div class="score-board">
+            <p>Puntaje: <span id="score">0</span></p>
+            <p>Vidas: <span id="lives">3</span></p>
+        </div>
+        <button id="startButton">Iniciar Juego</button>
+        <div id="gameOverScreen" style="display: none;">
+            <h2>💀¡Fin del Juego!</h2>
+            <p>Tu puntaje final es: <span id="finalScore">0</span></p>
+            <form id="scoreForm">
+                <label for="playerName">Nombre:</label>
+                <input type="text" id="playerName" required maxlength="10">
+                <label for="playerNumber">Número:</label>
+                <input type="number" id="playerNumber" required>
+                <button type="submit">Guardar Puntaje</button>
+            </form>
+            <button id="restartButton">Reiniciar Partida</button>
+        </div>
+        <h3>🏆Ranking de Puntajes</h3>
+        <ul id="highScores"></ul>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
+
